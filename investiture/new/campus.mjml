@@ -7,7 +7,7 @@
       <mj-text font-family=" Arial, sans-serif" font-size="18px" color="#004C46" line-height="1.45" font-weight="normal" align="center" />
 
       <mj-section padding="30px 0 0 0" />
-      <mj-button background-color="#004C46" color="#FFF" border="2px solid #FFF" font-size="16px" border-radius="15px" font-weight="bold" letter-spacing="1px" />
+      <mj-button background-color="#004C46" color="#FFF" font-family=" Arial, sans-serif" border="2px solid #FFF" font-size="16px" border-radius="15px" font-weight="bold" letter-spacing="1px" />
       <mj-divider border-width="1px" />
 
     </mj-attributes>
@@ -55,7 +55,7 @@
     </mj-section>
     <mj-section padding="0 0 40px 0">
       <mj-column>
-
+        https://web.humboldt.edu/content/web-accessibility-statement
       </mj-column>
     </mj-section>
   </mj-body>
