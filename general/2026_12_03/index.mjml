@@ -44,18 +44,18 @@
           <ul>
             <li>Usher Assistant</li>
             <li>Wheelchair Escort Assistant</li>
-            <li>Guest Attendance Tally Attendant</li>
             <li>Graduate Photo Release Assistant</li>
             <li>Parking & Transportation Assistant</li>
           </ul>
         </mj-text>
-        <mj-text padding-top="0">Commencement Crew members will earn a collectible <strong>Commencement Crew button each semester they serve</strong>—a small thank-you for being part of the team and celebration. Don’t miss out on the inaugural button!</mj-text>
+        <mj-text padding-top="0">Or be added to the waitlist to serve as a flexible alternate. Alternates may be contacted and assigned to an open shift or role if roles and shifts are not filled, scheduled staff cancel or become unavailable, or additional event support is needed.</mj-text>
+        <mj-text>Commencement Crew members will earn a collectible <strong>Commencement Crew button each semester they serve</strong>—a small thank-you for being part of the team and celebration. Don’t miss out on the inaugural button!</mj-text>
         <mj-text><strong>Ready to join the crew?</strong> Please make arrangements with your supervisor about adjustments to your weekly work schedule, <a href="https://www.signupgenius.com/go/10C0445ABA62BA2F5CF8-64493245-fall#/" style="color: #864e27;">then indicate your availability and role preference
         </a> by <strong>Wednesday, Dec. 9</strong>. Final shift details and assignments will be sent closer to the event.</mj-text>
         <mj-text>For more information on faculty and staff participation, visit the <a href="https://www.humboldt.edu/commencement/commencement-support-fall" style="color: #864e27;">Commencement Support</a> page.</mj-text>
         <mj-text font-size="18px"><strong>Ceremony Schedule</strong></mj-text>
         <mj-text>Fall Commencement will include two ceremonies:</mj-text>
-        <mj-text><strong>1:00 p.m. | College of Arts, Humanities & Social Sciences and College of Professional Studies <br>br
+        <mj-text><strong>1:00 p.m. | College of Arts, Humanities & Social Sciences and College of Professional Studies <br><br>
           3:30 p.m. | College of Natural Resources & Sciences
         </strong></mj-text>
         <mj-text>Graduates are assigned to a ceremony based on their major and college affiliation and must be registered to participate. Graduates who missed the registration deadline can reach out to <a href="mailto:grad@humboldt.edu" style="color: #864e27;">grad@humboldt.edu</a> to register.</mj-text>
@@ -63,7 +63,7 @@
         <mj-text>Guests should arrive at the Kinesiology & Athletics building (Lumberjack Arena) at least 30 minutes before the ceremony to allow ample time for security screening and seating.</mj-text>
         <mj-text font-size="18px"><strong>Venue Entry & Safety</strong></mj-text>
         <mj-text>To help ensure a safe and smooth Commencement, clear bag and entry procedures will be in place for all graduates and guests. Please review the <a href="https://www.humboldt.edu/commencement/faq" style="color: #864e27;">Commencement FAQ</a> before arriving for information about clear bags, entry procedures, and prohibited or illegal items. <strong>Please note that outside food or liquids, as well as empty metal or glass water containers, are not permitted</strong>. </mj-text>
-        <mj-text>Up-to-date information about Commencement, including important information for grads and guests, can be found on the Commencement website at <a href="https://commencement.humboldt.edu" style="color: #864e27;">commencement.humboldt.edu</a>. For general questions about Commencement, contact the Commencement Coordinator, Shannon Collart, at <a href="mailto:grad@humboldt" style="color: #864e27;">grad@humboldt</a>.edu.
+        <mj-text>Up-to-date information about Commencement, including important information for grads and guests, can be found on the Commencement website at <a href="https://commencement.humboldt.edu" style="color: #864e27;">commencement.humboldt.edu</a>. For general questions about Commencement, contact the Commencement Coordinator, Shannon Collart at <a href="mailto:grad@humboldt" style="color: #864e27;">grad@humboldt.edu</a>.
         </mj-text>
         <mj-text><em>Thanks to everyone participating in Fall 2026 Commencement. We can’t wait to celebrate Cal Poly Humboldt’s Class of Fall 2026 together!</em></mj-text>
       </mj-column>
