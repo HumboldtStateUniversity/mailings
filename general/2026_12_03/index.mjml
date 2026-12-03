@@ -1,0 +1,77 @@
+<mjml>
+  <mj-head>
+    <mj-title>Fall 2026 Commencement: Call for Support, Ceremony Details, and Other Important Information</mj-title>
+    <mj-attributes>
+      <mj-text font-family="Arial, sans-serif" font-size="15px" color="#004C46" line-height="20px" />
+      <mj-all font-family="Arial" />
+      <mj-section padding="30px 0 0 0" />
+      <mj-button background-color="#004C46" color="#FFF" border="2px solid #FFF" font-size="16px" border-radius="15px" font-weight="bold" letter-spacing="1px" />
+      <mj-divider border-width="1px" />
+
+    </mj-attributes>
+    <mj-style inline="inline"> h2 { line-height: 28px; } a { color: #864e27; } a.dark { color: #004C46; } li { padding-bottom: 10px; } .dark-wrap { background: #004C46; color: #fff; } .light-wrap { background: #FFFFFF; } @media only screen and (max-width: 420px) { .caption div { text-align: center !important; } } </mj-style>
+  </mj-head>
+  <mj-body background-color="#E9E3D0">
+    <mj-section padding="40px 0 0">
+      <mj-column>
+        <!-- wordmark on right -->
+        <!-- <mj-image src="https://mailings.humboldt.edu/polytechnic/img/header-right.png" alt="Cal Poly Humboldt" padding="0" /> -->
+        <!-- wordmark on left -->
+        <mj-image src="https://mailings.humboldt.edu/polytechnic/img/emailHeader-09262022.png" alt="Cal Poly Humboldt" padding="0" />
+      </mj-column>
+    </mj-section>
+    <mj-section css-class="light-wrap">
+      <mj-column>
+        <mj-text padding-top="0">
+          <h1 style="color:#004C45;font-size:18px;font-weight:bold;margin:0;text-align: left;"> A Message from Cal Poly Humboldt </h1>
+          <p id="date" style="color:#004C45;font-size:14px;font-weight:bold;margin:10px 0 20px 0;text-align: left;">December 3, 2026</p>
+          <p style="color:#004C45;font-size:22px;font-weight:bold;margin:10px 0 20px 0; line-height:28px">Fall 2026 Commencement: Call for Support, Ceremony Details, and Other Important Information</p>
+        </mj-text>
+        <mj-divider border-color="#F2A900" padding="0" />
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="light-wrap" padding-bottom="20px" padding-top="20px">
+
+      <mj-column>
+        <mj-text font-size="28px" font-weight="bold" line-height="24px" padding-bottom="0">Fall 2026 Commencement</mj-text>
+          <mj-text font-size="20px" font-weight="bold">Friday, December 18 | Lumberjack Arena</mj-text>
+        <mj-image src="https://mailings.humboldt.edu/general/2026_10_13/grad_122024_00970.jpg" alt="Graduates posing for photo" />
+        <mj-text>Graduation is a huge milestone for our students, and we need your help to make Fall 2026 Commencement a special day for them and their families!</mj-text>
+        <mj-text>Administrators, faculty, and staff are needed for the Commencement Crew, who provides hands-on, day-of support to help the event run smoothly. These roles are separate from participating in the faculty and staff processional.</mj-text>
+        <mj-text padding-bottom="0">Roles still needing to be filled include: </mj-text>
+        <mj-text padding-top="0" padding-bottom="0">
+          <ul>
+            <li>Usher Assistant</li>
+            <li>Wheelchair Escort Assistant</li>
+            <li>Guest Attendance Tally Attendant</li>
+            <li>Graduate Photo Release Assistant</li>
+            <li>Parking & Transportation Assistant</li>
+          </ul>
+        </mj-text>
+        <mj-text padding-top="0">Commencement Crew members will earn a collectible <strong>Commencement Crew button each semester they serve</strong>—a small thank-you for being part of the team and celebration. Don’t miss out on the inaugural button!</mj-text>
+        <mj-text><strong>Ready to join the crew?</strong> Please make arrangements with your supervisor about adjustments to your weekly work schedule, <a href="https://www.signupgenius.com/go/10C0445ABA62BA2F5CF8-64493245-fall#/" style="color: #864e27;">then indicate your availability and role preference
+        </a> by <strong>Wednesday, Dec. 9</strong>. Final shift details and assignments will be sent closer to the event.</mj-text>
+        <mj-text>For more information on faculty and staff participation, visit the <a href="https://www.humboldt.edu/commencement/commencement-support-fall" style="color: #864e27;">Commencement Support</a> page.</mj-text>
+        <mj-text font-size="18px"><strong>Ceremony Schedule</strong></mj-text>
+        <mj-text>Fall Commencement will include two ceremonies:</mj-text>
+        <mj-text><strong>1:00 p.m. | College of Arts, Humanities & Social Sciences and College of Professional Studies <br>br
+          3:30 p.m. | College of Natural Resources & Sciences
+        </strong></mj-text>
+        <mj-text>Graduates are assigned to a ceremony based on their major and college affiliation and must be registered to participate. Graduates who missed the registration deadline can reach out to <a href="mailto:grad@humboldt.edu" style="color: #864e27;">grad@humboldt.edu</a> to register.</mj-text>
+        <mj-text>Registered graduates and faculty and staff participating in the processional should arrive at the West Gym (RWC 202) no later than 45 minutes before their ceremony start time to allow time for security screening and check-in. </mj-text>
+        <mj-text>Guests should arrive at the Kinesiology & Athletics building (Lumberjack Arena) at least 30 minutes before the ceremony to allow ample time for security screening and seating.</mj-text>
+        <mj-text font-size="18px"><strong>Venue Entry & Safety</strong></mj-text>
+        <mj-text>To help ensure a safe and smooth Commencement, clear bag and entry procedures will be in place for all graduates and guests. Please review the <a href="https://www.humboldt.edu/commencement/faq" style="color: #864e27;">Commencement FAQ</a> before arriving for information about clear bags, entry procedures, and prohibited or illegal items. <strong>Please note that outside food or liquids, as well as empty metal or glass water containers, are not permitted</strong>. </mj-text>
+        <mj-text>Up-to-date information about Commencement, including important information for grads and guests, can be found on the Commencement website at <a href="https://commencement.humboldt.edu" style="color: #864e27;">commencement.humboldt.edu</a>. For general questions about Commencement, contact the Commencement Coordinator, Shannon Collart, at <a href="mailto:grad@humboldt" style="color: #864e27;">grad@humboldt</a>.edu.
+        </mj-text>
+        <mj-text><em>Thanks to everyone participating in Fall 2026 Commencement. We can’t wait to celebrate Cal Poly Humboldt’s Class of Fall 2026 together!</em></mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0 0 40px 0">
+      <mj-column>
+        <mj-image src="https://mailings.humboldt.edu/polytechnic/img/emailFooterDiamondH.png" alt="circle H graphic element" padding="0" />
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
