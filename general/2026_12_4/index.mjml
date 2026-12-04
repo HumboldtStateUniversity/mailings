@@ -1,0 +1,58 @@
+<mjml>
+  <mj-head>
+    <mj-title>Arcata Evening Bus Service to be Expanded</mj-title>
+    <mj-attributes>
+      <mj-text font-family="Arial, sans-serif" font-size="15px" color="#004C46" line-height="20px" />
+      <mj-all font-family="Arial" />
+      <mj-section padding="30px 0 0 0" />
+      <mj-button background-color="#004C46" color="#FFF" border="2px solid #FFF" font-size="16px" border-radius="15px" font-weight="bold" letter-spacing="1px" />
+      <mj-divider border-width="1px" />
+
+    </mj-attributes>
+    <mj-style inline="inline"> h2 { line-height: 28px; } a { color: #864e27; } a.dark { color: #004C46; } li { padding-bottom: 10px; } .dark-wrap { background: #004C46; color: #fff; } .light-wrap { background: #FFFFFF; } @media only screen and (max-width: 420px) { .caption div { text-align: center !important; } } </mj-style>
+  </mj-head>
+  <mj-body background-color="#E9E3D0">
+    <mj-section padding="40px 0 0">
+      <mj-column>
+        <!-- wordmark on right -->
+        <!-- <mj-image src="https://mailings.humboldt.edu/polytechnic/img/header-right.png" alt="Cal Poly Humboldt" padding="0" /> -->
+        <!-- wordmark on left -->
+        <mj-image src="https://mailings.humboldt.edu/polytechnic/img/emailHeader-09262022.png" alt="Cal Poly Humboldt" padding="0" />
+      </mj-column>
+    </mj-section>
+    <mj-section css-class="light-wrap">
+      <mj-column>
+        <mj-text padding-top="0">
+          <h1 style="color:#004C45;font-size:18px;font-weight:bold;margin:0;text-align: left;"> A Message from Cal Poly Humboldt </h1>
+          <p id="date" style="color:#004C45;font-size:14px;font-weight:bold;margin:10px 0 20px 0;text-align: left;">December 4, 2026</p>
+          <p style="color:#004C45;font-size:22px;font-weight:bold;margin:10px 0 20px 0; line-height:28px">Arcata Evening Bus Service to be Expanded</p>
+        </mj-text>
+        <mj-divider border-color="#F2A900" padding="0" />
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="light-wrap" padding-bottom="20px" padding-top="20px">
+
+      <mj-column>
+        <mj-text>Dear Campus Community,</mj-text>
+        <mj-text>We know that safe, reliable regional bus service matters to our students and the wider community.</mj-text>
+        <mj-text>I’m pleased to share that Humboldt Transit Authority (HTA), which operates local bus service throughout Humboldt County, and Cal Poly Humboldt have approved a contract for evening bus service in Arcata through the end of June 2027.</mj-text>
+        <mj-text>Through this new contract, University-funded <a href="https://hta.org/agencies/arcata-and-mad-river/A%20Orng" style="color: #864e27;">Orange Route service</a> will also operate during weekends, campus holidays, and summer breaks, when the University is not in session. This is the result of close work with HTA to find sustainable ways to serve our campus and community. </mj-text>
+        <mj-text>We look forward to working with HTA early next year on a multi-year contract to secure evening services beyond June 2027 and for the years to come. </mj-text>
+        <mj-text>Questions have come up about the Hinarr Hu Moulik shuttle: Cal Poly Humboldt has secured multiple successful bids for a provider to operate the service after December. We expect to issue a contract in the coming weeks with services beginning in time for January move-in.</mj-text>
+        <mj-text>We recognize that changes to bus service have been frustrating. Thank you to everyone who has shared their concerns and feedback. We’re committed to communicating clearly and providing updates as we move forward. In the meantime, please check out our <a href="https://www.humboldt.edu/transportation-parking/local-bus-transit-services-faq" style="color: #864e27;">FAQs</a> for the latest and most accurate information. </mj-text>
+        <mj-text>Sincerely,</mj-text>
+        <mj-image src="https://mailings.humboldt.edu/general/signatures/michaelSpagnaSignature.png" alt="Michael E. Spagna signature" width="200px" align="left"/>
+          <mj-text>Mike Fisher <br>
+          Vice President for Administration & Finance
+        </mj-text>
+
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0 0 40px 0">
+      <mj-column>
+        <mj-image src="https://mailings.humboldt.edu/polytechnic/img/emailFooterDiamondH.png" alt="circle H graphic element" padding="0" />
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
