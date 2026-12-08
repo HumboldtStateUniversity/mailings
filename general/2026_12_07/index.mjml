@@ -1,0 +1,70 @@
+<mjml>
+  <mj-head>
+    <mj-title>Shaping Cal Poly Humboldt’s Future Together</mj-title>
+    <mj-attributes>
+      <mj-text font-family="Arial, sans-serif" font-size="15px" color="#004C46" line-height="20px" />
+      <mj-all font-family="Arial" />
+      <mj-section padding="30px 0 0 0" />
+      <mj-button background-color="#004C46" color="#FFF" border="2px solid #FFF" font-size="16px" border-radius="15px" font-weight="bold" letter-spacing="1px" />
+      <mj-divider border-width="1px" />
+
+    </mj-attributes>
+    <mj-style inline="inline"> h2 { line-height: 28px; } a { color: #864e27; } a.dark { color: #004C46; } li { padding-bottom: 10px; } .dark-wrap { background: #004C46; color: #fff; } .light-wrap { background: #FFFFFF; } @media only screen and (max-width: 420px) { .caption div { text-align: center !important; } } </mj-style>
+  </mj-head>
+  <mj-body background-color="#E9E3D0">
+    <mj-section padding="40px 0 0">
+      <mj-column>
+        <!-- wordmark on right -->
+        <!-- <mj-image src="https://mailings.humboldt.edu/polytechnic/img/header-right.png" alt="Cal Poly Humboldt" padding="0" /> -->
+        <!-- wordmark on left -->
+        <mj-image src="https://mailings.humboldt.edu/polytechnic/img/emailHeader-09262022.png" alt="Cal Poly Humboldt" padding="0" />
+      </mj-column>
+    </mj-section>
+    <mj-section css-class="light-wrap">
+      <mj-column>
+        <mj-text padding-top="0">
+          <h1 style="color:#004C45;font-size:18px;font-weight:bold;margin:0;text-align: left;"> A Message from Cal Poly Humboldt </h1>
+          <p id="date" style="color:#004C45;font-size:14px;font-weight:bold;margin:10px 0 20px 0;text-align: left;">December 7, 2026</p>
+          <p style="color:#004C45;font-size:22px;font-weight:bold;margin:10px 0 20px 0; line-height:28px">Shaping Cal Poly Humboldt’s Future Together</p>
+        </mj-text>
+        <mj-divider border-color="#F2A900" padding="0" />
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="light-wrap" padding-bottom="20px" padding-top="20px">
+
+      <mj-column>
+        <mj-text>Dear Campus Community,</mj-text>
+        <mj-text>Over the past several months, we have been engaged in an important conversation about the future of Cal Poly Humboldt. Together, we have explored what makes our University distinctive, what we aspire to become, and where we should focus our collective efforts over the next five years.</mj-text>
+        <mj-text>That conversation began last spring with listening sessions and a three-question survey inviting members of our campus community to share their perspectives. At Fall Welcome, more than 400 faculty and staff contributed ideas and aspirations for our University's future. In August, we convened a Strategic Planning Council of approximately 60 members from across the University, building on our existing shared governance structures. Through Council working sessions, campus surveys, and conversations with community partners, we have continued to gather perspectives and refine our direction.</mj-text>
+        <mj-text>Your collective efforts have helped shape three overarching strategic goals that I am pleased to share with you today, along with a brief video update on our progress.</mj-text>
+        <mj-image src="https://mailings.humboldt.edu/general/2026_12_07videoframe.jpg" alt="Image of video with play button" href="https://youtu.be/7XtR7K3uk7c" />
+        <mj-divider />
+        <mj-text padding-left="45px" padding-right="40px" font-size="18px" font-weight="bold">Goal 1: Increase Enrollment & Maximize Student Success</mj-text>
+        <mj-text padding-left="45px" padding-right="40px">Cal Poly Humboldt will attract, support, and retain students by providing opportunities for every student to realize their potential through graduation and beyond.</mj-text>
+        <mj-text padding-left="45px" padding-right="40px" font-size="18px" font-weight="bold">Goal 2: Deliver Distinctive Programs & Hands-on Learning</mj-text>
+        <mj-text padding-left="45px" padding-right="40px">Cal Poly Humboldt will cultivate responsive and distinctive academic programs through excellent teaching, hands-on learning, and research opportunities that prepare graduates for meaningful careers, lifelong learning, and contributions to society and the environment.</mj-text>
+        <mj-text padding-left="45px" padding-right="40px" font-size="18px" font-weight="bold">Goal 3: Impact Our Region</mj-text>
+        <mj-text padding-left="45px" padding-right="40px">In collaboration with communities and Tribal Nations across Northern California, Cal Poly Humboldt will drive innovation, advance sustainability, and expand economic and cultural opportunities that enhance quality of life throughout our region.</mj-text>
+        <mj-divider />
+        <mj-text>These goals reflect the broad support we heard through our campus survey, as well as the thoughtful feedback that helped us strengthen them. They have evolved considerably through our conversations, and I am grateful to everyone who has contributed to their development.
+        </mj-text>
+        <mj-text>Our focus now turns to developing the strategies that will help us achieve these goals. In January, we will share the full draft strategic plan with the campus community and invite another round of feedback through a survey before finalizing the plan. We look forward to formally introducing our new strategic plan at Investiture on February 12.</mj-text>
+        <mj-text>A strategic plan is most meaningful when it reflects our shared aspirations and when we each see a role for ourselves in bringing it to life. From our earliest listening sessions through our ongoing Council discussions, your participation has been essential to this effort.</mj-text>
+        <mj-text>Thank you to our Strategic Planning Council members, our shared governance partners, and everyone who has taken the time to attend a session, participate in a survey, share an idea, or engage in a conversation about Humboldt's future.</mj-text>
+        <mj-text>Success is best when co-created and I am excited about what we can accomplish together.</mj-text>
+        <mj-text>Sincerely,</mj-text>
+        <mj-image src="https://mailings.humboldt.edu/general/signatures/carvajalRichard_signature.png" width="200px" align="left" alt="President Carvajal's signature"/>
+          <mj-text>Richard A. Carvajal <br>
+          President
+        </mj-text>
+
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0 0 40px 0">
+      <mj-column>
+        <mj-image src="https://mailings.humboldt.edu/polytechnic/img/emailFooterDiamondH.png" alt="circle H graphic element" padding="0" />
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
